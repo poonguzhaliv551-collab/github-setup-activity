@@ -1,0 +1,1 @@
+I have learned the basics of Git and GitHub, including repository creation, file upload, and version control.
